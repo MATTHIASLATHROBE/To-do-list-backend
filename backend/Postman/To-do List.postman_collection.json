@@ -1,0 +1,402 @@
+{
+	"info": {
+		"_postman_id": "e0b83580-3cea-4d1b-b8f9-4192ea139dab",
+		"name": "To-do List",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48198725",
+		"_collection_link": "https://lathrobematthias738-6744621.postman.co/workspace/d5e92f30-c388-4270-87dc-48d8dfc132f7/collection/48198725-e0b83580-3cea-4d1b-b8f9-4192ea139dab?action=share&source=collection_link&creator=48198725"
+	},
+	"item": [
+		{
+			"name": "User Requests",
+			"item": [
+				{
+					"name": "Login  User",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									""
+								],
+								"type": "text/javascript",
+								"packages": {},
+								"requests": {}
+							}
+						}
+					],
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    // \"Email\": \"matthias@gmail.com\",\r\n    // \"Password\": \"math.12.34\"\r\n\r\n    \"Email\": \"questions @gmail.com\",\r\n    \"Password\": \"choi.12.34\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5555/api/user/login",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5555",
+							"path": [
+								"api",
+								"user",
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Logout User",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"Email\": \"matthias@gmail.com\",\r\n    \"Password\": \"math.12.34\"\r\n}"
+						},
+						"url": {
+							"raw": "http://localhost:5555/api/user/logout",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5555",
+							"path": [
+								"api",
+								"user",
+								"logout"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New User",
+					"event": [
+						{
+							"listen": "prerequest",
+							"script": {
+								"exec": [
+									""
+								],
+								"type": "text/javascript",
+								"packages": {},
+								"requests": {}
+							}
+						}
+					],
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"Name\": \"Matthias\",\r\n    \"Email\": \"matthias@gmail.com\",\r\n    \"Role\": \"admin\",\r\n    \"Password\": \"math.12.34\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5555/api/user/register",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5555",
+							"path": [
+								"api",
+								"user",
+								"register"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GetAll User",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "Single User",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"Email\": \"matthias@gmail.com\",\r\n    \"Password\": \"math.12.34\"\r\n}"
+						},
+						"url": {
+							"raw": "http://localhost:5555/api/user/694c6d8483a4a78432c5b232",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5555",
+							"path": [
+								"api",
+								"user",
+								"694c6d8483a4a78432c5b232"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"Email\": \"matthias@gmail.com\",\r\n    \"Password\": \"math.12.34\"\r\n}"
+						},
+						"url": {
+							"raw": "http://localhost:5555/api/user/694c67bf60e2e7feccca8cb5",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5555",
+							"path": [
+								"api",
+								"user",
+								"694c67bf60e2e7feccca8cb5"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete User",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5555/api/user/",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5555",
+							"path": [
+								"api",
+								"user",
+								""
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Tasks Request",
+			"item": [
+				{
+					"name": "All User Tasks",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "All Task",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "Update Task",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"Title\": \"Complete Backend API\",\r\n  \"Description\": \"Finish implementing authentication and authorization\",\r\n  \"Status\": \"in-progress\",\r\n  \"DueDate\": \"2025-01-30\",\r\n  \"Category\": \"Development\",\r\n  \"Priority\": \"low\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5555/api/task/update/69502d82af79d0a857454c8a",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5555",
+							"path": [
+								"api",
+								"task",
+								"update",
+								"69502d82af79d0a857454c8a"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Task",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"Title\": \"Complete Backend API\",\r\n  \"Description\": \"Finish implementing authentication and authorization\",\r\n  \"Status\": \"in-progress\",\r\n  \"DueDate\": \"2025-01-30\",\r\n  \"Category\": \"Development\",\r\n  \"Priority\": \"low\"\r\n}"
+						},
+						"url": {
+							"raw": "http://localhost:5555/api/task/delete/69502d82af79d0a857454c8a",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5555",
+							"path": [
+								"api",
+								"task",
+								"delete",
+								"69502d82af79d0a857454c8a"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "CreateTask",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "// {\r\n//   \"Title\": \"Complete Backend API\",\r\n//   \"Description\": \"Finish implementing authentication and authorization\",\r\n//   \"Status\": \"in-progress\",\r\n//   \"DueDate\": \"2025-01-05\",\r\n//   \"Category\": \"Development\",\r\n//   \"Priority\": \"high\"\r\n// }\r\n\r\n{\r\n  \"Title\": \"Design Database Schema\",\r\n  \"Description\": \"Create collections and define relationships for the todo application\",\r\n  \"Status\": \"Pending\",\r\n  \"DueDate\": \"2025-01-02\",\r\n  \"Category\": \"Planning\",\r\n  \"Priority\": \"Medium\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5555/api/task/create",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5555",
+							"path": [
+								"api",
+								"task",
+								"create"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get SingleTask",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5555/api/task/6950342c5855d840557f67ee",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5555",
+							"path": [
+								"api",
+								"task",
+								"6950342c5855d840557f67ee"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	],
+	"auth": {
+		"type": "bearer",
+		"bearer": [
+			{
+				"key": "token",
+				"value": "{{token}}",
+				"type": "string"
+			}
+		]
+	},
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					"const token = pm.environment.get(\"token\");\r",
+					"const expiresAt = pm.environment.get(\"token_exp\");\r",
+					"\r",
+					"if (!token || Date.now() > expiresAt) {\r",
+					"  pm.sendRequest({\r",
+					"    url: \"http://localhost:5555/api/user/login\",\r",
+					"    method: \"POST\",\r",
+					"    header: { \"Content-Type\": \"application/json\" },\r",
+					"    body: {\r",
+					"      mode: \"raw\",\r",
+					"      raw: JSON.stringify({\r",
+					"        email: \"test@mail.com\",\r",
+					"        password: \"123456\"\r",
+					"      })\r",
+					"    }\r",
+					"  }, (err, res) => {\r",
+					"    const data = res.json();\r",
+					"\r",
+					"    pm.environment.set(\"token\", data.token);\r",
+					"    pm.environment.set(\r",
+					"      \"token_exp\",\r",
+					"      Date.now() + 6 * 24 * 60 * 60 * 1000\r",
+					"    );\r",
+					"  });\r",
+					"}"
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "Authorization ",
+			"value": ""
+		}
+	]
+}
